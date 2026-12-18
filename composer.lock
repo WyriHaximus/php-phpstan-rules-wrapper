@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f8b888810b40f90c8751d7b6a150ad9b",
+    "content-hash": "3fea19f742feada152f0887e2d1867c6",
     "packages": [
         {
             "name": "entropy/entropy",
@@ -262,7 +262,8 @@
                 "issues": "https://github.com/phar-io/version/issues",
                 "source": "https://github.com/phar-io/version/tree/3.2.1"
             },
-            "time": "2022-02-21T01:04:05+00:00"
+            "time": "2022-02-21T01:04:05+00:00",
+            "published-time": "2022-02-21T01:04:30+00:00"
         },
         {
             "name": "php-parallel-lint/php-console-color",
@@ -583,28 +584,28 @@
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.7",
+            "version": "2.1.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "23501e313a071323b92c8d101cb318af423d07d6"
+                "reference": "86f22d8de00a3b8ce9e9b8a263679d454376fafc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/23501e313a071323b92c8d101cb318af423d07d6",
-                "reference": "23501e313a071323b92c8d101cb318af423d07d6",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/86f22d8de00a3b8ce9e9b8a263679d454376fafc",
+                "reference": "86f22d8de00a3b8ce9e9b8a263679d454376fafc",
                 "shasum": ""
             },
             "require": {
                 "phar-io/version": "^3.2",
                 "php": "^7.4 || ^8.0",
-                "phpstan/phpstan": "^2.3.6"
+                "phpstan/phpstan": "^2.4.0"
             },
             "conflict": {
                 "phpunit/phpunit": "<7.0"
             },
             "require-dev": {
-                "nikic/php-parser": "^5",
+                "nikic/php-parser": "^5.9",
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
@@ -635,9 +636,10 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.7"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.11"
             },
-            "time": "2026-12-03T11:58:11+00:00"
+            "time": "2026-12-11T07:42:07+00:00",
+            "published-time": "2026-12-11T07:43:49+00:00"
         },
         {
             "name": "phpstan/phpstan-strict-rules",
