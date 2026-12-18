@@ -6,6 +6,8 @@ parameters:
             enabled: false
         noPhpstanIgnore:
             enabled: false
+        noTernary:
+            enabled: false
     errorFormat: friendly
     type_coverage:
         constant: 100
