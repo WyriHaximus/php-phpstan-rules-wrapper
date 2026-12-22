@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": "^8.4",
-        "ergebnis/phpstan-rules": "^2.20.0",
+        "ergebnis/phpstan-rules": "^2.21.0",
         "phpstan/extension-installer": "^1.4.4",
         "phpstan/phpstan": "^2.4.1",
         "phpstan/phpstan-deprecation-rules": "^2.0.7",
