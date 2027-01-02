@@ -37,5 +37,13 @@
                 "extension.neon"
             ]
         }
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@php utils/update-readme-included-rulesets.php || true"
+        ],
+        "post-update-cmd": [
+            "@php utils/update-readme-included-rulesets.php || true"
+        ]
     }
 }

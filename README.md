@@ -17,6 +17,7 @@ Works out of the box due to [`phpstan/extension-installer`](https://github.com/p
 
 # Included rulesets
 
+<!-- included-rulesets:start -->
 * [`ergebnis/phpstan-rules`](https://packagist.org/packages/ergebnis/phpstan-rules)
 * [`phpstan/phpstan-deprecation-rules`](https://packagist.org/packages/phpstan/phpstan-deprecation-rules)
 * [`phpstan/phpstan-mockery`](https://packagist.org/packages/phpstan/phpstan-mockery)
@@ -29,6 +30,7 @@ Works out of the box due to [`phpstan/extension-installer`](https://github.com/p
 * [`tomasvotruba/type-coverage`](https://packagist.org/packages/tomasvotruba/type-coverage)
 * [`wyrihaximus/phpstan-no-safe`](https://packagist.org/packages/wyrihaximus/phpstan-no-safe)
 * [`yamadashy/phpstan-friendly-formatter`](https://packagist.org/packages/yamadashy/phpstan-friendly-formatter)
+<!-- included-rulesets:end -->
 
 # License
 
