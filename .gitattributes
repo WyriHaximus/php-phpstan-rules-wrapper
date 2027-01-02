@@ -2,6 +2,7 @@
 .github/ export-ignore
 etc/ export-ignore
 tests/ export-ignore
+utils/ export-ignore
 var/ export-ignore
 .devcontainer.json export-ignore
 .editorconfig export-ignore
