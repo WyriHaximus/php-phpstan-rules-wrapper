@@ -23,3 +23,5 @@ parameters:
         usageExcluders:
             tests:
                 enabled: true
+    symplify:
+        naming: false
